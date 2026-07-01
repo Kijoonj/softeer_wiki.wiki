@@ -1,12 +1,12 @@
 ### Weekly 
-- [[Week1]]
+- [[Week 1]]
 
-- [[Week2]]
+- [[Week 2]]
 
-- [[Week3]]
+- [[Week 3]]
 
-- [[Week4]]
+- [[Week 4]]
 
-- [[Week5]]
+- [[Week 5]]
 
-- [[Week6]]
+- [[Week 6]]
